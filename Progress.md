@@ -1,7 +1,7 @@
 ### Holiday Construction ~20/7/2021
 First order. This includes batteries, motor driver, valve, solar panels, air pump, fuel gauge, PMOS and LTE Antenna
 
-![Core Order](./pictures/ord1Core.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/ord1Core.jpg" alt="Core Order" width="40%"/>
 
 Taking a photo of a photo for higher resolution haha
 
