@@ -97,8 +97,8 @@ She has finally set sail in the lake! We didn't have a bottle of wine and didn't
 
 Revision 2 chamber data stream flowing clearly! 10 minute intervals from the timing circuit are working as intended.
 
-<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd4.jpg" alt="Rev2 Deployment Logs" width="40%"/>
-<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd15.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd4.png" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd5.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 <img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd6.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Fart Tub chamber has now been observed on multiple occasions to be sitting very low on the water. May be an issue with high winds or choppy water.
