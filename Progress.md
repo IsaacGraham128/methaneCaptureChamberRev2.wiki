@@ -1,7 +1,7 @@
 ### Holiday Construction ~20/7/2021
 Order first . This includes batteries, motor driver, valve, solar panels, air pump, fuel guage, PMOS and LTE Antenna
 
-![Core Order](./pictures/ord1Core.jpg)
+![Core Order](pictures/ord1Core.jpg)
 
 Taking a photo of a photo for higher resolution haha
 
