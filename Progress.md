@@ -1,7 +1,7 @@
 ### Holiday Construction ~20/7/2021
 First order. This includes batteries, motor driver, valve, solar panels, air pump, fuel gauge, PMOS and LTE Antenna
 
-![Core Order](pictures/ord1Core.jpg)
+![Core Order](./pictures/ord1Core.jpg)
 
 Taking a photo of a photo for higher resolution haha
 
@@ -85,7 +85,7 @@ Added some stickers for the fun of it.
 
 <br>
 
-#### Chamber Deployment
+### Chamber Deployment
 Battery upgrade using a PyJuice.
 
 ![Rev2 Deployment Logs](./pictures/sd1.jpg)
@@ -126,7 +126,7 @@ Latest MPPT has arrived. Installed without any problems.
 
 <br>
 
-#### Chamber Failures
+### Chamber Failures
 
 Accidentally a power cable was crimped by the logger box roof, need to be more careful redeploying the Fart Tub.
 
