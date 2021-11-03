@@ -31,7 +31,8 @@ Maximise chamber flotation and minimise likelihood of tipping.
 <br>
 
 ### *Solar Modifications*
-#### Goals: Maximise charging capabilities of solar power system whilst maintaining reasonable size factor to prevent "sail" effects.
+#### Goals:
+Maximise charging capabilities of solar power system whilst maintaining reasonable size factor to prevent "sail" effects.
 
 #### Options:
 - 2x 10W panels:
