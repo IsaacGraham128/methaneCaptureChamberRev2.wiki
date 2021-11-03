@@ -88,41 +88,41 @@ Added some stickers for the fun of it.
 ### Chamber Deployment
 Battery upgrade using a PyJuice.
 
-![Rev2 Deployment Logs](./pictures/sd1.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd1.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 She has finally set sail in the lake! We didn't have a bottle of wine and didn't want to risk it sinking...
 
-![Rev2 Deployment Logs](./pictures/sd2.jpg)
-![Rev2 Deployment Logs](./pictures/sd3.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd2.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd3.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Revision 2 chamber data stream flowing clearly! 10 minute intervals from the timing circuit are working as intended.
 
-![Rev2 Deployment Logs](./pictures/sd4.png)
-![Rev2 Deployment Logs](./pictures/sd5.jpg)
-![Rev2 Deployment Logs](./pictures/sd6.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd4.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd15.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd6.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Fart Tub chamber has now been observed on multiple occasions to be sitting very low on the water. May be an issue with high winds or choppy water.
 
-![Rev2 Deployment Logs](./pictures/sd7.jpg)
-![Rev2 Deployment Logs](./pictures/sd8.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd7.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd8.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Retrieved chamber has been taken ashore. MPPT has been replaced with a temporary unit, water condensation had entered the chamber via the valve. Valve extra cable has been sealed with epoxy and a new MPPT has been installed. No damage to other equipment.
 
-![Rev2 Deployment Logs](./pictures/sd9.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd9.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Velcro attachment method has been a success. Logging box was simple to remove from panels, tubing, sensor box, and the flotation chamber. Reading data off of SIM card.
 
-![Rev2 Deployment Logs](./pictures/sd10.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd10.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 Chamber has been redeployed.
 
-![Rev2 Deployment Logs](./pictures/sd11.jpg)
-![Stickers still work...](./pictures/sd12.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd11.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd12.jpg" alt="Stickers still work..." width="40%"/>
 
 Latest MPPT has arrived. Installed without any problems.
 
-![Rev2 Deployment Logs](./pictures/ord2MPPT.jpg)
-![Rev2 Deployment Logs](./pictures/sd13.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/ord2MPPT.jpg" alt="Rev2 Deployment Logs" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/sd13.jpg" alt="Rev2 Deployment Logs" width="40%"/>
 
 <br>
 
@@ -130,57 +130,57 @@ Latest MPPT has arrived. Installed without any problems.
 
 Accidentally a power cable was crimped by the logger box roof, need to be more careful redeploying the Fart Tub.
 
-![Rev2 Failures](./pictures/mn1.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn1.jpg" alt="Rev2 Failures" width="40%"/>
 
 Fart tub has tipped in the high Brisbane winds. Funnily enough this was after the first tub tipped, may indicate the tub is capable of staying afloat but is unlikely to do so consistently.
 
-![Rev2 Failures](./pictures/mn2.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn2.jpg" alt="Rev2 Failures" width="40%"/>
 
 Minor water ingress compared to the first tub revision.
 
-![Rev2 Failures](./pictures/mn3.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn3.jpg" alt="Rev2 Failures" width="40%"/>
 
 Corrosion present on the perfboard soldering and the methane and C02 sensors.
 
-![Rev2 Failures](./pictures/mn4.jpg)
-![Rev2 Failures](./pictures/mn5.jpg)
-![Rev2 Failures](./pictures/mn6.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn4.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn5.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn6.jpg" alt="Rev2 Failures" width="40%"/>
 
 Newly attached extra gland for individual solar panel cable entry. Removing a potential point of failure as the gland with two cables could not sufficiently seal itself.
 
-![Rev2 Failures](./pictures/mn7.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn7.jpg" alt="Rev2 Failures" width="40%"/>
 
 Arduino unit needed to have its boot-loader re-burnt due to the water ingress.
 
-![Rev2 Failures](./pictures/mn8.jpg)
-![Rev2 Failures](./pictures/mn9.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn8.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn9.jpg" alt="Rev2 Failures" width="40%"/>
 
 Logger and sensor boxes have been cleaned and put back together after removing water and corrosion.
 
-![Rev2 Failures](./pictures/mn10.jpg)
-![Rev2 Failures](./pictures/mn11.jpg)
-![Rev2 Failures](./pictures/mn12.jpg)
-![Rev2 Failures](./pictures/mn13.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn10.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn11.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn12.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn13.jpg" alt="Rev2 Failures" width="40%"/>
 
 Chamber has been successfully redeployed.
 
-![Rev2 Failures](./pictures/mn14.jpg)
-![Rev2 Failures](./pictures/mn15.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn14.jpg" alt="Rev2 Failures" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn15.jpg" alt="Rev2 Failures" width="40%"/>
 
 To compensate for the tipping, fishing trace and weights have been added to serve as an additional anchor.
 
-![Rev2 Anchor fix](./pictures/nfix1.jpg)
-![Rev2 Anchor fix](./pictures/nfix2.jpg)
-![Rev2 Anchor fix](./pictures/nfix4.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/nfix1.jpg" alt="Rev2 Anchor fix" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/nfix2.jpg" alt="Rev2 Anchor fix" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/nfix4.jpg" alt="Rev2 Anchor fix" width="40%"/>
 
 Anchors have appeared to have worked a little too well... Chamber has tipped...
 
-![Rev2 Failures](./pictures/mn16.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn16.jpg" alt="Rev2 Failures" width="40%"/>
 
 Chamber has been retrieved and is currently undergoing a logger check via the SD card. And what a smile...
 
-![Rev2 Failures](./pictures/mn17.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn17.jpg" alt="Rev2 Failures" width="40%"/>
 
 Chamber did not successfully push data after deployment. After retrieval the suspected C02 sensor was seen covered in corrosion around its voltage regulator. Had cause the tub to short circuit and drain the battery. Will need to replace entire unit or attempt to remove corrosion and replace the components around and including the regulator.
 
-![Rev2 Failures](./pictures/mn18.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/mn18.jpg" alt="Rev2 Failures" width="40%"/>
