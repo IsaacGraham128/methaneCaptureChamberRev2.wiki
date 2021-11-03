@@ -5,83 +5,83 @@ First order. This includes batteries, motor driver, valve, solar panels, air pum
 
 Taking a photo of a photo for higher resolution haha
 
-![Jokey Photos](./pictures/hc1.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc1.jpg" alt="Jokey Photos" width="40%"/>
 
 Picture of the initial box sizing of electrical components
 
-![Initial box sizing](./pictures/hc3.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc3.jpg" alt="Initial box sizing" width="40%"/>
 
 Initial box sizing now including MTTP, air pump and valve.
 
-![Initial box sizing](./pictures/hc4.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc4.jpg" alt="Initial box sizing" width="40%"/>
 
 Logging chamber on the flotation device equipped with top and intake/exhaust glands and antenna, including velcro hinge combinations for solar panel mounting.
 
-![Initial chamber placement](./pictures/hc5.jpg)
-![Initial chamber placement](./pictures/hc6.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc5.jpg" alt="Initial chamber placement" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc6.jpg" alt="Initial chamber placement" width="40%"/>
 
 Demonstration of solar panel side mount using previously mentioned Velcro and hinge.
 
-![Single solar panel demonstration](./pictures/hc7.jpg)
-![Double solar panel demonstration](./pictures/hc8.jpg)
-![Le Tub](./pictures/hc9.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc7.jpg" alt="Single solar panel demonstration" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc8.jpg" alt="Double solar panel demonstration" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc6.jpg" alt="Le Tub" width="40%"/>
 
 Initial overnight flotation test.
 
-![Initial box flotation testing](./pictures/hc10.jpg)
-![Initial box sizing](./pictures/hc11.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc10.jpg" alt="Initial box flotation testing" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc11.jpg" alt="Initial box sizing" width="40%"/>
 
 
 Cutout section for logging box Velcro attachment. Made in an effort to allow box modification and retrieval more simple. Flotation chamber now features external glands to allow for pumping in and out of the chamber space itself.
 
-![Velcro attachment spot](./pictures/hc12.jpg)
-![Chamber glands](./pictures/hc13.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc12.jpg" alt="Velcro attachment spot" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc13.jpg" alt="Chamber glands" width="40%"/>
 
 Beginning electrical component attachment. Voltage regulator, fuel gauge, pump, valve and MPPT have been attached with the required leads.
 
-![Initial electrical building](./pictures/hc14.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc14.jpg" alt="Initial electrical building" width="40%"/>
 
 Cutout and insertion for externally available 6 pin header to connect between main data logger and sensor unit.
 
-![Sensor cable cutout](./pictures/hc15.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc15.jpg" alt="Sensor cable cutout" width="40%"/>
 
 Initial placement planning for all main electronic components on perfboard.
 
-![Main electronic component placement](./pictures/hc18.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc18.jpg" alt="Main electronic component placement" width="40%"/>
 
 Circuit soldered for timer circuit and the PMOS circuit connection.
 
-![Initial box sizing](./pictures/hc19.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc19.jpg" alt="Initial box sizing" width="40%"/>
 
 Sensor cables have been attached with suitable JST headers for logger attachment.
 
-![Sensor cable headers](./pictures/hc20.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc20.jpg" alt="Sensor cable headers" width="40%"/>
 
 Motor driver headers and jumper cables added.
 
-![Electronic construction](./pictures/hc21.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc21.jpg" alt="Electronic construction" width="40%"/>
 
 Near fully soldered board for Arduino, GPS, SD card, motor driver, timer circuit and power line.
 
-![Electronic construction](./pictures/hc22.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc22.jpg" alt="Electronic construction" width="40%"/>
 
 MPPT with Rsens and appropriate cables connected.
 
-![MPPT cables](./pictures/hc22.5.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc22.5.jpg" alt="MPPT cables" width="40%"/>
 
 Completed electronic construction placed into the logger box.
 
-![Finalised initial electronic construction](./pictures/hc23.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc23.jpg" alt="Finalised initial electronic construction" width="40%"/>
 
 Finalised box construction with all tubing connected.
 
-![Finalised Rev2 prototype](./pictures/hc24.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/hc24.jpg" alt="Finalised Rev2 prototype" width="40%"/>
 
 Added some stickers for the fun of it.
 
-![Dont look inside](./pictures/newSticker1.jpg)
-![Stinkyyyy](./pictures/newSticker2.jpg)
-![Would you like to?](./pictures/newSticker3.jpg)
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/newSticker1.jpg" alt="Dont look inside" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/newSticker2.jpg" alt="Stinkyyyy" width="40%"/>
+<img src="https://raw.githubusercontent.com/IsaacGraham128/methaneCaptureChamberRev2/main/pictures/newSticker3.jpg" alt="Would you like to?" width="40%"/>
 
 <br>
 
